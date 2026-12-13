@@ -13,6 +13,6 @@ dependencies:
   version: 16.0.14
 - name: memcached
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 8.8.10
-digest: sha256:343c240520b0521eec9dd8909724fdcf78e45f688532d679cb8e099a1fcb2745
-generated: "2026-12-06T17:31:58.731425056Z"
+  version: 8.8.11
+digest: sha256:34dd3ef8a46ea9b965ca4930f16bacab2195fba579ed2d0b1b22e813e0436d5f
+generated: "2026-12-13T17:30:53.491237973Z"
